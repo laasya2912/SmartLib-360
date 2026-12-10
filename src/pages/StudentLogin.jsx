@@ -55,10 +55,7 @@ function StudentLogin() {
         <div className="login-visual">
           <p className="login-eyebrow">YOUR WORLD OF KNOWLEDGE</p>
           <h1>Every book opens a <span>new world.</span></h1>
-          <p className="login-visual-description">
-            Discover, explore and learn. Your personal library
-            experience begins here.
-          </p>
+
 
           <div className="login-book-art">
             <div className="art-book art-book-back"></div>

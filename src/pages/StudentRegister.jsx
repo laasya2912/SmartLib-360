@@ -99,10 +99,7 @@ function StudentRegister() {
         <div className="register-visual">
           <p className="register-eyebrow">BEGIN YOUR JOURNEY</p>
           <h1>A new chapter <span>starts here.</span></h1>
-          <p>
-            Create your student account and step into a smarter,
-            more connected library experience.
-          </p>
+          
 
           <div className="register-book-decoration">
             <div className="register-book register-book-one"></div>
