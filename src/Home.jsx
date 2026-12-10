@@ -1,4 +1,4 @@
-import "./Home.css";
+import "./home.css";
 import { Link } from "react-router-dom";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { useRef, useState } from "react";
